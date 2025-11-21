@@ -1,0 +1,2 @@
+# subquery-assignment
+my assignment
